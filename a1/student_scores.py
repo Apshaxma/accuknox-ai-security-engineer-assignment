@@ -9,7 +9,7 @@ import requests
 
 REAL_SCORES_URL = (
     "https://raw.githubusercontent.com/Apshaxma/"
-    "accuknox-ai-security-engineer-assignment/main/student_scores.json"
+    "accuknox-ai-security-engineer-assignment/master/student_scores.json"
 )
 
 
